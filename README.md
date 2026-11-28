@@ -130,11 +130,11 @@ scikit-learn used distance weighting.
 
 | Metric | scikit-learn KNN | Kinlens KNN |
 |---|---:|---:|
-| Accuracy | 75.00% | 75.00% |
-| F1 | 60.32% | 60.32% |
-| Recall | 52.78% | 52.78% |
+| Accuracy | $75.00\%$ | $75.00\%$ |
+| F1 | $60.32\%$ | $60.32\%$ |
+| Recall | $52.78\%$ | $52.78\%$ |
 
-Both implementations agreed on all 100 test predictions (100% prediction
+Both implementations agreed on all 100 test predictions ($100\%$ prediction
 agreement). The reproducible benchmark and neighbor examples are available in
 [`kinlens-performace.ipynb`](src/kinlens/notebooks/kinlens-performace.ipynb).
 
