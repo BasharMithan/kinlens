@@ -21,22 +21,6 @@ Kinlens separates data preparation, neighbor search, distance calculation,
 voting, and classification so each part can be understood and extended
 independently.
 
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"background": "transparent"}}}%%
-flowchart TD
-    CSV --> Builder["DatasetBuilder"]
-    Builder --> Dataset["Dataset<br/>(numeric features, encoded labels, class mapping)"]
-    Dataset --> Fit["Classifier.fit()"]
-    Query --> Explain["Classifier.explain()"]
-    Fit --> Explain
-    Explain --> Search["Search strategy + distance metric"]
-    Search --> Result["SearchResult<br/>(neighbor indices and distances)"]
-    Result --> Voting["Voting strategy"]
-    Voting --> Weights["Neighbor weights"]
-    Weights --> Scores["Class-score aggregation"]
-    Scores --> Prediction["Prediction and confidence"]
-    Prediction --> Explanation
-```
 
 ### Main components
 
